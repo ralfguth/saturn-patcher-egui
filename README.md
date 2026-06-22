@@ -44,4 +44,4 @@ Produces `target/release/saturn-patcher` and `target/release/saturn-patcher-gui`
 
 ## License
 
-GPL-2.0-only. The EDC/ECC primitives are ported from [`ecmlib`](https://github.com/Danixu/rust-error-code-modeler) (MIT), originally from Neill Corlett's [ECM](https://web.archive.org/web/20200625132518/http://www.neillcorlett.com/cmps/).
+GPL-3.0-or-later. The EDC/ECC primitives are ported from [`ecmlib`](https://github.com/Danixu/rust-error-code-modeler) (MIT), originally from Neill Corlett's [ECM](https://web.archive.org/web/20200625132518/http://www.neillcorlett.com/cmps/).

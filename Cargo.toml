@@ -2,7 +2,7 @@
 name = "saturn-patcher-egui"
 version = "0.1.0"
 edition = "2024"
-license = "GPL-2.0-only"
+license = "GPL-3.0-or-later"
 description = "Cross-platform applier for Sega Saturn Patcher (.ssp) patches"
 repository = "https://github.com/ralfguth/saturn-patcher-egui"
 readme = "README.md"
